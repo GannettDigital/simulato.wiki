@@ -1,1 +1,1 @@
-temp
+Purpose: The first step towards plug and play drivers in Simulato is to implement an additional driver to handle use cases other than user interfaces.
