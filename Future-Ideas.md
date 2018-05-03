@@ -1,1 +1,0 @@
-Design plans for future features in Simulato should be listed here to better accommodate collaboration and feedback from those working on the project
