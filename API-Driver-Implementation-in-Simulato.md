@@ -8,3 +8,22 @@ Four components are necessary in the next iteration of driver implementation for
 * Response Objects
 * API Expected State
 
+Descriptions: (Not finalized may be augmented later)
+# API Driver
+* Must be able to handle requests and responses from the API
+
+# Request
+* Type of Request
+* Related payload or parameters
+* Pre-conditions made of responses
+
+# Response
+* Type of Response
+* Related payload
+
+# API Expected State
+* BuildResponse(options)
+* GetPayload(request)
+* GetPayload(response)
+* CompareResponse(comparedResponse)
+* RegisterResponse(request)
