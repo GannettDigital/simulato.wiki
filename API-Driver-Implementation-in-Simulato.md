@@ -27,3 +27,8 @@ Descriptions: (Not finalized may be augmented later)
 * GetPayload(response)
 * CompareResponse(comparedResponse)
 * RegisterResponse(request)
+
+# Simulato Changes
+* Split Expected State between UI and API
+* Include switch in driverHandler to use UI or API driver
+
