@@ -18,7 +18,6 @@ Creating models
 Advanced topics:
 * Children
 * Datastore
-* Generators
 * Events
 
 	
