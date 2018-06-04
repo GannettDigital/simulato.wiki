@@ -51,3 +51,6 @@ Simulato’s executor is responsible for executing a single test case. The actua
   * State Compare Report (for effects failures)
 
 ### Design Diagram
+
+[Link](https://www.lucidchart.com/documents/view/366468c5-00ef-446c-aa07-6244aa895c93/0)
+
