@@ -1,10 +1,10 @@
-Simulato Executor
+## Simulato Executor
 
-Introduction:
+### Introduction:
 
 Simulato’s executor is responsible for executing a single test case. The actual execution of the code is done in a node child process created from simulato’s test runner. This document specifies the interactions inside the code and the design of the executor.
 
-Requirements:
+### Requirements:
 
 * A singular test is run
 * Creates a driver used to run the tests
@@ -29,14 +29,7 @@ Requirements:
   * Report requirements are detailed in the report section of this document
 * Driver is stopped when test is finished
 
-	
-
-
-
-
-
-
-Report Requirements:
+### Report Requirements:
 
 * Test Name
 * Test Status
@@ -56,3 +49,5 @@ Report Requirements:
     * Message
     * Stack
   * State Compare Report (for effects failures)
+
+### Design Diagram
