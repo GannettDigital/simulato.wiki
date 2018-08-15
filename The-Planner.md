@@ -1,6 +1,7 @@
 ## Forward State Space Seach With New Action Heuristic
 
 ### Overview
+* This is the currently used algorithm for all planning
 * Progresses forward throughout the search space
 * Uses heuristic prioritizes nodes that have **new** actions
 
