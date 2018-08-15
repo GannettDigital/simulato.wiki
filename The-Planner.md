@@ -1,9 +1,15 @@
-Current Algorithm
+## Forward State Space Seach With New Action Heuristic
 
-* Forward state space search
-* Uses heuristic to which nodes to process next
-* The heuristic prioritizes nodes that have **new** actions
+### Overview
+* Progresses forward throughout the search space
+* Uses heuristic prioritizes nodes that have **new** actions
 
-Pros
+### Pros
 * A lot faster than regular search
-* Does very well for systems that have new
+* Does very well for systems that have new actions that chain together
+
+### Cons
+* Very slow if new actions do not chain together
+* Simply reverts back to slow searching when can't find anything new
+
+
