@@ -28,25 +28,41 @@
 * Simply reverts back to slow searching when can't find anything new
 * Does not find the optimal path
 
-## Forward State Space Search With Options
+## Forward State Space Search With Options/Termination Criteria
 
 ### Overview
 * Progresses forward throughout the state space
 * Produce a specific set of plans based on options
 
-Pros
+### Pros
 * Good for small state spaces
 * Can generate tests easily for different coverage criteria
     * Example: Create all plans of length 5 or less
 * Guarenteed solution
 
-Cons
+### Cons
 * Very slow (essentially unusable) for large state spaces
+
+## Distributed Versions of All Forward State Space Search Algorithms
+
+### Overview
+* Use multiple workers (threads, other computers) to search through the state space
+* Use multiple heuristics for the workers
+
+### Pros
+* Most likely faster
+* Can use multiple approaches on same state space
+
+### Cons
+* Potentially high complexity
+* NodeJS only has experimental support for threads in version 10
 
 ## Random
 
 ### Overview
 * Randomly generate plans
+* Directed by options, if desired
+    * Example: Length, tags, other metadata
 
 ### Pros
 * Extremely simple
@@ -55,17 +71,6 @@ Cons
 ### Cons
 * May not meet coverage criteria
 * No guarenteed solution
-
-## Random With Options
-
-### Overview
-* Randomly generate plans according to a set of options
-
-### Pros
-* Simple
-* Produces many different paths through the system
-* Directed by options
-    * Example: Length, tags, other metadata
 
 ### Cons
 * May not meet coverage criteria
@@ -86,6 +91,41 @@ Cons
 * Requires test plans to have already been generated
 * Depending on options, a solution may not be guarenteed (think harder about if this is true)
 * Can get very complex depending on supported options
+
+## Mutation
+
+### Overview
+* Mutant: an invalid test
+* Create a mutant plan using seed plans using a set of mutators
+* Run the mutant against the system and expect it to fail
+
+### Pros
+* An automated way to generate negative tests
+* Very quick to generate tests
+     
+### Cons
+* This less accurate than a true negative test since it only expects a failure to occur and not a specific failure
+* Dependent on coming up with good mutators
+
+## Genetic
+
+### Overview
+* Create a new **valid** plan using seed tests cases (possibly human curated)
+* The plan is created using a set of mutators
+* Run the "genetically modified" plan against the system and expect it to pass
+* Use a scoring system to determine if the "genetically modified" plan is better
+
+### Pros
+* Cheap way to generate similar test cases
+* Create better and better tests (if scoring system is good)
+
+### Cons
+* Dependent on coming up with good mutators
+* Dependent on a scoring system for creating "better" plans
+* Expensive if the scoring system depends on running the test
+
+
+
 
 
 
