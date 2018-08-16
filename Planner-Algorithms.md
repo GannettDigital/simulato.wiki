@@ -1,3 +1,11 @@
+# Introduction
+
+Typically, modern planners use lots of online planning and replanning techniques since they are expected to operate while the system is executing the plan. For example, a self driving car might create a plan to get from point A to point B. The self driving car would then have utilize different techniques (neural networks, machine learning, etc) to process data as it drives in order to determine which actions to take. The self driving system is constantly replanning and evaluating the environment around it to make the best decision for the goal at hand (get to point B in this case).
+
+For testing, the system under test is expected to work. Therefore, many current reseach topics in AI may not be directly applicable since the created plan generated is expected to work. However, this does not discount potential applications of these technologies in this realm. Further exploration is needed.
+
+In this documents a plan is the test case.
+
 ## Forward State Space Search
 
 ### Overview
@@ -125,8 +133,19 @@
 * Expensive if the scoring system depends on running the test
 
 
+## Learning From Data
 
+### Overview
+* Use a dataset to learn how to create a plan
+    * Machine learning, neural networks, etc
 
+### Pros
+* Potentially very high quality plans based on useful data
+* In sync with current research and may be able to utilize already build solutions (Cloud APIs, etc)
+
+### Cons
+* Must have good data
+* Lots of technical expertise requried
 
 
 
