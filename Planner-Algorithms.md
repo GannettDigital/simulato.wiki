@@ -11,6 +11,9 @@ In this documents a plan is the test case.
 ### Overview
 * Progresses forward throughout the state space
 
+### Business Value
+* Generate shorest (therefore fastest) possible tests
+
 ### Pros
 * Always finds the optimal path
 * Guarenteed solution
@@ -25,6 +28,9 @@ In this documents a plan is the test case.
 * This is the currently used algorithm for all planning
 * Progresses forward throughout the state space
 * Uses heuristic prioritizes nodes that have **new** actions
+
+### Business Value
+* Generate tests is for larger systems fairly quickly
 
 ### Pros
 * Can be a lot faster than regular search
@@ -42,6 +48,9 @@ In this documents a plan is the test case.
 * Progresses forward throughout the state space
 * Produce a specific set of plans based on options
 
+### Business Value
+* Generate tests for smaller systems to ensure it meets certain standards
+
 ### Pros
 * Good for small state spaces
 * Can generate tests easily for different coverage criteria
@@ -57,6 +66,9 @@ In this documents a plan is the test case.
 * Use multiple workers (threads, other computers) to search through the state space
 * Use multiple heuristics for the workers
 
+### Business Value
+* Generate tests faster
+
 ### Pros
 * Most likely faster
 * Can use multiple approaches on same state space
@@ -71,6 +83,10 @@ In this documents a plan is the test case.
 * Randomly generate plans
 * Directed by options, if desired
     * Example: Length, tags, other metadata
+
+### Business Value
+* Take very different paths through the system
+* Quickly make an infiinite number of valid tests quickly
 
 ### Pros
 * Extremely simple
@@ -90,6 +106,9 @@ In this documents a plan is the test case.
 * Create new plans based on existing plans
 * Currently referred to by the misnomer "longer tests algorithm"
 
+### Business Value
+* Filter tests to more suit certain use cases needs with options
+
 ### Pros
 * Produce "better" plans now that knowledge has been gained about the system under test
 * Achieve a complex set of goals more easily
@@ -107,6 +126,9 @@ In this documents a plan is the test case.
 * Create a mutant plan using seed plans using a set of mutators
 * Run the mutant against the system and expect it to fail
 
+### Business Value
+* Easily create negative style tests
+
 ### Pros
 * An automated way to generate negative tests
 * Very quick to generate tests
@@ -123,6 +145,9 @@ In this documents a plan is the test case.
 * Run the "genetically modified" plan against the system and expect it to pass
 * Use a scoring system to determine if the "genetically modified" plan is better
 
+### Business Value
+* Create higher quality tests in an automated way
+
 ### Pros
 * Cheap way to generate similar test cases
 * Create better and better tests (if scoring system is good)
@@ -138,6 +163,9 @@ In this documents a plan is the test case.
 ### Overview
 * Use a dataset to learn how to create a plan
     * Machine learning, neural networks, etc
+
+### Business Value
+* Very high quality tests
 
 ### Pros
 * Potentially very high quality plans based on useful data
