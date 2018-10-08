@@ -86,7 +86,7 @@ In this documents a plan is the test case.
 
 ### Business Value
 * Take very different paths through the system
-* Quickly make an infiinite number of valid tests quickly
+* Quickly make an infiinite number of valid tests
 
 ### Pros
 * Extremely simple
