@@ -96,10 +96,6 @@ In this documents a plan is the test case.
 * May not meet coverage criteria
 * No guarenteed solution
 
-### Cons
-* May not meet coverage criteria
-* No guarenteed solution
-
 ## Offline Replanning With Options
 
 ### Overview
